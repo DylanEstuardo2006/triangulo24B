@@ -19,10 +19,10 @@ class ModeloTriangulo: ContractTriangulo.modeloTriangulo {
     override fun tipo(l1: Float, l2: Float, l3: Float): String {
         var tipo = "";
         if (l1 == l2 && l2 == l3) {
-           return "El triangulo es equilatero";
+            return "El triangulo es equilatero";
         } else if (l1 != l2 && l2 != l3 && l3 != l1)
         {
-           return  "El triangulo es escaleno ";
+            return  "El triangulo es escaleno ";
         } else
         {
             return "El triangulo es isoceles";
@@ -32,7 +32,8 @@ class ModeloTriangulo: ContractTriangulo.modeloTriangulo {
     }
 
     override fun validaTriangulo(l1: Float,l2: Float, l3: Float): Boolean {
-       return(l1 + l2 > l3 && l3 + l2 > l1 && l1 + l3> l2);
+        return(l1 + l2 > l3 && l3 + l2 > l1 && l1 + l3> l2);
 
     }
+
 }
